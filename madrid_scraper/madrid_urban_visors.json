@@ -1,0 +1,1822 @@
+[
+  {
+    "name": "Acebeda, La",
+    "base_url": "https://laacebeda.org",
+    "visor_url": "http://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-ocupaci%C3%B3n-suelo.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-fiscal-reguladora-de-terrenos-urbanos.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-fiscal-reguladora-del-impuesto-bienes-inmuebles.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-fiscal-del-impuesto-actividades-econ%C3%B3micas.pdf",
+      "https://laacebeda.org/wp-content/uploads/2023/01/ordenanza-de-terraza-y-quiosco-de-hosteleria.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-construccion.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-expedici%C3%B3n-documentos-administrativos.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-fiscal-reguladora-del-impuesto-construcciones-obras.pdf",
+      "https://laacebeda.org/wp-content/uploads/2020/04/Ordenanza-fiscal-reguladora-del-impuesto-vehiculos.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Ajalvir",
+    "base_url": "https://www.villadeajalvir.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Alameda del Valle",
+    "base_url": "https://www.alamedadelvalle.es",
+    "visor_url": "http://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/ED-ENTREGA-ED04-signed-signed.pdf",
+    "ordinances": [
+      "https://www.alamedadelvalle.es/wp-content/uploads/2024/12/OrdenanzaTasaAbastecimientoAgua_BOCM-20241210-48.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2025/01/Ordenanza_TasaBasura_BOCM-20241231-21.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/ORDENANZA-BOCM-16-DE-MARZO-DE-2012.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/Ordenanza-PRECIOS-PUBLICOS.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/Ordenanza-UTILIZACION-DE-BIENES-PUBLICOS.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2025/01/Ordenanza_IBI_modificacion_20241231.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/ORDENANZA-ICIO.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/Ordenanza-TASA-RECOGIDA-VEHICULOS-VIA-PUBLICA.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/Ordenanza-IBI-correccionerrores-BOCM-20200523-1.pdf",
+      "https://www.alamedadelvalle.es/wp-content/uploads/2023/05/Ordenanza-IBI-IVTM-IAE-BOCM-20201202-47.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Alcalá de Henares",
+    "base_url": "https://www.ayto-alcaladehenares.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Alcobendas",
+    "base_url": "https://www.alcobendas.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Alcorcón",
+    "base_url": "https://www.ayto-alcorcon.es",
+    "visor_url": "https://www.ayto-alcorcon.es/sites/default/files/2026-02/03.%20ANUNCIO%20PLAZO%20INSTANCIAS%20JEFE%20SECCI%C3%93N%20PLANEAMIENTO%20Y%20GESTI%C3%93N%2C%20INF%20Y%20OOPP%20-%20BOE%2002.02.26.pdf",
+    "pgou_pdf": "https://www.ayto-alcorcon.es/sites/default/files/2026-02/03.%20ANUNCIO%20PLAZO%20INSTANCIAS%20JEFE%20SECCI%C3%93N%20PLANEAMIENTO%20Y%20GESTI%C3%93N%2C%20INF%20Y%20OOPP%20-%20BOE%2002.02.26.pdf",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Aldea del Fresno",
+    "base_url": "https://www.aldeadelfresno.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Algete",
+    "base_url": "http://aytoalgete.es",
+    "visor_url": "http://aytoalgete.es/index.php?option=com_content&view=article&id=192:pgou-algete&catid=85:ayuntamiento&Itemid=654",
+    "pgou_pdf": "",
+    "ordinances": [
+      "http://aytoalgete.es/imagesEdicto_Anuncio_modificacin_Ordenanza_Fiscal_IVTM_1.pdf",
+      "http://aytoalgete.es/images/reglamentos_ordenanzas/Modificacion_Ordenanza_Residuos.pdf",
+      "http://aytoalgete.es/images/reglamentos_ordenanzas/PARTICIPACI%C3%93N%20CIUDADANA%20-%20Reglamento%20de%20Participaci%C3%B3n%20Ciudadana.pdf",
+      "http://aytoalgete.es/images/Edicto_Anuncio_modificacin_Ordenanza_Fiscal_IBI.pdf",
+      "http://aytoalgete.es/images/Hacienda/Edicto_Anuncio_modificaci%C3%B3n_Ordenanza_Fiscal_IVTM_0_emisiones_Eco.pdf",
+      "http://aytoalgete.es/images/DOCUMENTACION/202405/BOCM-20210303-28-Ordenanza-terrazas.pdf",
+      "http://aytoalgete.es/images/Industria/Edicto-Anuncio-modificaci%C3%B3n-Ordenanza-Fiscal-Terrazas-2021.pdf",
+      "http://aytoalgete.es/images/DOCUMENTACION/202409/ORDENANZA_REGULADORA_DE_LA_PUBLICIDAD_EXTERIOR_BOCM_287_DE_2_DE_DICIEMBRE_DE_2005_PAG-93_A_96.pdf",
+      "http://aytoalgete.es/images/reglamentos_ordenanzas/BOCM%20Ordenanza%20de%20ruidos%20Algete.pdf",
+      "http://aytoalgete.es/images/reglamentos_ordenanzas/BOCM%20Ordenanza%20residuos%20Algete.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Alpedrete",
+    "base_url": "https://www.alpedrete.es",
+    "visor_url": "https://www.alpedrete.es/download/declaracion-responsable-urbanistica-inicio-de-obra/?tmstv=1771425181",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Ambite",
+    "base_url": "https://ambite.es",
+    "visor_url": "https://www.ambite.es/Ficheros/Documentos/BOCM-20220517-74-OrdenanzaFiscalReguladoradelaTasaporPrestaciondeServiciosUrbanisticos.PDF",
+    "pgou_pdf": "https://www.ambite.es/Ficheros/Documentos/1-Acuerdo.pdf",
+    "ordinances": [
+      "https://www.ambite.es/Ficheros/Documentos/ORDENANZA-ANIMALES-3.pdf",
+      "https://www.ambite.es/Ficheros/Documentos/N23OrdenanzaSIST.ESPEC.PAGOSconlamodificacion.pdf",
+      "https://www.ambite.es/Ficheros/Documentos/OrdenanzaGestiondeResiduosdeconstruccionydemolicion..pdf",
+      "https://cms.ambite.es/Ficheros/Documentos/SOLICITUDLICENCIAnuevaordenanza.pdf",
+      "https://cms.ambite.es/Ficheros/Documentos/SOLICITUDLICENCIAnuevaordenanza19-01-2022.pdf",
+      "https://cms.ambite.es/Ficheros/Documentos/BOCM-20250516-48-OrdenanzaPuntodeVoluminosos.pdf",
+      "https://www.ambite.es/Ficheros/Documentos/N7ModificacionOrdenanzaIBI.pdf",
+      "https://cms.ambite.es/Ficheros/Documentos/SOLICITUDDECLARACIONnuevaordenanza19-01-2022.pdf",
+      "https://www.ambite.es/Ficheros/Documentos/N34UltimaModificacionOrdenanzaACUERDOREGULADORPRECIOPUBLICOPISCINAYACTIVIDADESDEPORTIVAS.pdf",
+      "https://www.ambite.es/Ficheros/Documentos/BOCM-20250120-41-ORDENANZADELATASAPORLAPRESTACIONDELSERVICIODERECOGIDATRANSPORETEYTRATAMIENTODERESIDUOS.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Anchuelo",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Aranjuez",
+    "base_url": "https://www.aranjuez.es",
+    "visor_url": "https://www.aranjuez.es/ciudadanos-cs-aranjuez-solicita-que-se-abra-una-mesa-de-trabajo-y-estudio-para-el-desarrollo-urbanistico-de-puente-largo/#content",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Arganda del Rey",
+    "base_url": "https://www.ayto-arganda.es",
+    "visor_url": "https://geoportal.ayto-arganda.es/portal/apps/sites/",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Atazar, El",
+    "base_url": "http://www.elatazar.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Batres",
+    "base_url": "https://www.batres.es",
+    "visor_url": "https://www.batres.es/areas-municipales/urbanismo-e-infraestructuras/documentos-urbanisticos",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/anexo-arbolado-autoctono.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/ordenanzacontribucionesespeciales.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/ordenanzasubvenciones.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/ordenanzavados.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/ordenanzadominiopublico.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/ordenanzaiivtnu.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/ordenanza-tasa-basura.pdf",
+      "https://www.batres.es/images/2024/NOTICIAS/ORDENANZA%20GENERAL%20REGULADORA%20BASES%20PARA%20CONCESION%20DE%20SUBVENCIONES%20AYTO.BATRES.pdf",
+      "https://www.batres.es/images/ayuntamiento/ordenanzas/Ordenanza_Municipal_Reguladora_de_la_Proteccin_y_Tenencia_de_Animales_de_Compaa.pdf",
+      "https://www.batres.es/images/2022/BANDO/20220613_LIBRO_DE_BANDOS_2022-0008_BANDO_INSPECCI%C3%93N_ORDENANZAS_MUNICIPALES.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Becerril de la Sierra",
+    "base_url": "https://becerrildelasierra.org",
+    "visor_url": "https://becerrildelasierra.org/index.php/info-y-contacto/descargas?task=download.send&id=1580:modelo-declaracion-responsable-urbanistica-2022&catid=2",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Belmonte de Tajo",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Berrueco, El",
+    "base_url": "http://www.elberrueco.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Berzosa del Lozoya",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Boadilla del Monte",
+    "base_url": "https://www.ayuntamientoboadilladelmonte.org",
+    "visor_url": "http://ayuntamientoboadilladelmonte.org/licencias-urbanisticas-documentacion",
+    "pgou_pdf": "http://ayuntamientoboadilladelmonte.org/sites/default/files/Uploads/bocm_-_publicacion_anuncio_aprobacion_definitiva_presupuesto_2021_2021-01-28_0.pdf",
+    "ordinances": [
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020precio_publico_servicio_de_terapia_del_centro_de_atencion_a_la_familia.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020tasa_recogida_animales.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020precio_publico_servicio_ayuda_a_domicilio.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020tasa_distribucion_agua.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020tasa_instalacion_quioscos_atracciones_espectaculos.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020tasa_reserva_espacio_publico.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020tasa_estacionamiento_de_vehiculos_retirada_y_deposito.pdf",
+      "http://ayuntamientoboadilladelmonte.org/sites/default/files/ordenanza_tpmr_2016_bocam.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/documentos/ordenanzas/2020precio_publico_prestacion_de_servicios_y_cesion_instalaciones.pdf",
+      "https://ayuntamientoboadilladelmonte.org/sites/default/files/ordenanza_iae__0.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Boalo, El",
+    "base_url": "http://www.elboalo-cerceda-mataelpino.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Braojos",
+    "base_url": "https://www.braojos.org",
+    "visor_url": "https://braojos.org/tu-ayuntamiento/normativa-municipal/planeamiento-urbanistico",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Brea de Tajo",
+    "base_url": "https://breadetajo.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://breadetajo.es/pdf/27_ordenanza_dependencias_instasles_municipales.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Brunete",
+    "base_url": "https://brunete.org/wordpress",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Buitrago del Lozoya",
+    "base_url": "https://www.buitrago.org",
+    "visor_url": "https://www.buitrago.org/normativa/urbanismo/584-avance-plan-general-ordenacion-urbana",
+    "pgou_pdf": "https://www.buitrago.org/images/stories/URBANISMO/avancePGOU/4_ESTUDIOS%20SECTORIALES/4_8_2018_AS-8_INFORME_ARQUEOLOGICO.pdf",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Bustarviejo",
+    "base_url": "http://www.bustarviejo.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Cabanillas de la Sierra",
+    "base_url": "https://www.cabanillasdelasierra.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Cadalso de los Vidrios",
+    "base_url": "http://www.cadalsodelosvidrios.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Camarma de Esteruelas",
+    "base_url": "http://camarmadeesteruelas.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "http://camarmadeesteruelas.es/media/1118/ordenanza_tasa_cementerio.pdf",
+      "http://camarmadeesteruelas.es/media/1113/ordenanzafiscalescuelamusica.pdf",
+      "http://camarmadeesteruelas.es/media/1110/texto_refundido_ordenanza_general_recaudacion_ii.pdf",
+      "http://camarmadeesteruelas.es/media/1117/ordenanza_reguladora_cementerio.pdf",
+      "http://camarmadeesteruelas.es/media/1116/ordenanzafiscalsubvenciones.pdf",
+      "http://camarmadeesteruelas.es/media/1108/ordenanza_plusvalias.pdf",
+      "http://camarmadeesteruelas.es/media/1122/ordenanza_construcciones.pdf",
+      "http://camarmadeesteruelas.es/media/1127/ordenanzassubvenciones.pdf",
+      "http://camarmadeesteruelas.es/media/1093/ordenanzainstalacionesdeportivas.pdf",
+      "http://camarmadeesteruelas.es/media/1095/ordenanzaanimales.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Campo Real",
+    "base_url": "http://www.camporeal.es",
+    "visor_url": "https://idem.comunidad.madrid/cartografia/sitcm/html/visor.htm?municipio=033",
+    "pgou_pdf": "http://www.boe.es/boe/dias/2007/01/31/pdfs/A04499-04507.pdf",
+    "ordinances": [
+      "http://www.camporeal.es/archivos/ordenanzas/28CAJEROS_2016.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/45.ADMINISTRACION_ELECTRONICA.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/32TERRAZAS_FISCAL.pdf",
+      "http://www.camporeal.es/images/archivos/ordenanzas/BOCM-20250124-51.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/04CONTRIBUCIONES.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/38ZONAZUL_MOD_2016.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/23MATRIMONIOS_2016.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/16VADOS_2016.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/26EXAMEN.pdf",
+      "http://www.camporeal.es/archivos/ordenanzas/09CEMENTERIO1.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Canencia",
+    "base_url": "https://www.canencia.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Carabaña",
+    "base_url": "http://www.xn--ayuntamientocarabaa-d4b.es",
+    "visor_url": "http://www.xn--ayuntamientocarabaa-d4b.es/cms/flexpaper/aspnet/visor_boletines.aspx?doc=acta%5F5%5Fde%5F29092016%2Epdf",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Casarrubuelos",
+    "base_url": "https://casarrubuelos.es",
+    "visor_url": "",
+    "pgou_pdf": "http://casarrubuelos.es/wp-content/uploads/20211213_Aprobacion-definitiva-REGLAMENTO-ORGANICO-MUNICIPAL-ORGANOS-COLEGIADOS-Y-FUNCIONAMIENTO-PLENO_VIGOR-3012022.pdf",
+    "ordinances": [
+      "http://casarrubuelos.es/wp-content/uploads/Ordenanza-N%C2%BA-1.-Impuesto-sobre-Bienes-Inmuebles-IBI-2024.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/Ordenanza-N%C2%BA-3.-Construcciones-instalaciones-y-obras..pdf",
+      "http://casarrubuelos.es/wp-content/uploads/Ordenanza-SEPT.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/Ordenanza-N%C2%BA-4.-Incremento-valor-terrenos-naturaleza-urbana.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/Cap%C3%ADtuloIII.Art%C3%ADculo53.OrdenanzaRecaudaci%C3%B3nAytoCasarrubuelos.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/Ordenanza-Fiscal-Tasa-Examen.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/Ordenanza-Municipal-Reguladora-Licencia-y-Declaraci%C3%B3n-responsable-en-t%C3%A9rmino-municipal-Casarrubuelos.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/ATI-003-TASA-licencias-urban%C3%ADsticas.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/OF-Tasa-N%C2%BA-3-Licencias-Urbanisticas-AytoCasarrubuelos.pdf",
+      "http://casarrubuelos.es/wp-content/uploads/ORDENANZA-FISCAL-DE-GESTION-DE-RESIDUOS-2026.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Cenicientos",
+    "base_url": "http://www.cenicientos.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Cercedilla",
+    "base_url": "http://www.cercedilla.es",
+    "visor_url": "https://cercedilla.es/DOCUMENTACION2/urbanismo/PGOUC/B1-DOCUMENTACION-INFORMATIVA/VOL3-PLANOS-INFORMACION/038_AV_PGOUCercedilla_202405_vol3_DI_PL-I_INDICE.pdf",
+    "pgou_pdf": "https://cercedilla.es/DOCUMENTACION2/urbanismo/PGOUC/B4-DOCUMENTACION-AMBIENTAL/VOL2-PLANOS-AMBIENTALES/DIE-05_Usos%20del%20suelo.%20Vegetacion%20Actual.pdf",
+    "ordinances": [
+      "https://cercedilla.es/DOCUMENTACION2/ordenanzas/PUBLICACION_BOCAM_IBI_31122025.pdf",
+      "https://cercedilla.es/DOCUMENTACION/Anuncios/ORDENANZA%20AGUA%202018.pdf",
+      "https://cercedilla.es/DOCUMENTACION/urbanismo/25Ordenanza%20Reguladora%20Del%20Impuesto%20Sobre%20Construcciones,%20Instalaciones%20Y%20Obras.pdf",
+      "https://cercedilla.es/archivos/anuncios/pdf/20Ordenanza%20Reguladora%20De%20La%20Tasa%20Por%20Visitas%20A%20Museos,%20Exposiciones,%20Bibliotecas,%20Monumentos%20Hist%C3%B3ricos%20O%20Art%C3%ADsticos.pdf",
+      "https://cercedilla.es/DOCUMENTACION2/varios/ordenanza%20fiscal%20instalaciones%20deportivas.pdf",
+      "https://cercedilla.es/archivos/anuncios/pdf/18Ordenanza%20Reguladora%20de%20La%20Tasa%20Por%20Prestaci%C3%B3n%20Del%20Servicio%20De%20Cementerios%20Municipales,%20Conducci%C3%B3n%20De%20Cad%C3%A1vere.pdf",
+      "https://cercedilla.es/archivos/anuncios/pdf/25Ordenanza%20Reguladora%20Del%20Impuesto%20Sobre%20Construcciones,%20Instalaciones%20Y%20Obras.pdf",
+      "https://cercedilla.es/archivos/anuncios/pdf/23Ordenanza%20Reguladora%20Del%20Impuesto%20Sobre%20Actividades%20Econ%C3%B3micas.pdf",
+      "https://cercedilla.es/DOCUMENTACION2/ordenanzas/ORDENANZA%20FISCAL%20REGULADORA%20DE%20LA%20TASA%20POR%20LA%20PRESTACION%20DEL%20SERVICIO%20DE%20RECOGIDA%20DE%20RESIDUOS%20SOLIDOS%20URBANOS,%20SU%20TRATAMIENTO%20Y%20ELIMINACION.pdf",
+      "https://cercedilla.es/archivos/anuncios/pdf/10Ordenanza%20Reguladora%20De%20La%20Tasa%20Por%20Licencias%20Urban%C3%ADsticas%20Exigidas%20Por%20La%20Legislaci%C3%B3n%20Del%20Suelo%20Y%20Ordenaci%C3%B3n.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Cervera de Buitrago",
+    "base_url": "https://www.aytocerveradebuitrago.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Chapinería",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Chinchón",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Ciempozuelos",
+    "base_url": "https://www.ayto-ciempozuelos.org",
+    "visor_url": "https://ayto-ciempozuelos.org/index.php/urbanismo/#pgou-plan-general-de-ordenacion-urbana/1545",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Collado Mediano",
+    "base_url": "http://www.colladomediano.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Collado Villalba",
+    "base_url": "http://www.colladovillalba.es/es",
+    "visor_url": "https://www.colladovillalba.es/documents/39207/592674/ordenanza-reg.-entid.-colabor.-urbanisticas-bocm-20260202-49.pdf/a064d4d5-82fa-85ad-f370-52dc085418ae?t=1770038693728",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Colmenar de Oreja",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Colmenar del Arroyo",
+    "base_url": "http://www.colmenardelarroyo.es",
+    "visor_url": "",
+    "pgou_pdf": "http://www.colmenardelarroyo.es/gestor/descargas/apertura.pdf",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Colmenar Viejo",
+    "base_url": "https://carpeta.colmenarviejo.es/GDCarpetaCiudadano/login.do",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Colmenarejo",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Corpa",
+    "base_url": "https://www.ayuntamientocorpa.es",
+    "visor_url": "http://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "https://www.ayuntamientocorpa.es/Ficheros/Documentos/CATALOGO-DE-BIENES-PROTEGIDOS(1).pdf",
+    "ordinances": [
+      "https://www.ayuntamientocorpa.es/Ficheros/Documentos/ORDENANZA-MUNICIPAL-REGULADORA-DEL-VALLADO-Y-LIMPIEZA-DE-SOLARES-Y-PARCELAS-DE-TERMINO-MUNICIPAL-DE-CORPA.pdf",
+      "https://www.ayuntamientocorpa.es/Ficheros/Documentos/ORDENANZA-PLUSVALIA.pdf",
+      "https://www.ayuntamientocorpa.es/Ficheros/Documentos/ORDENANZA-ANUNCIO-BOCM.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Coslada",
+    "base_url": "http://coslada.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Cubas de la Sagra",
+    "base_url": "http://www.aytocubasdelasagra.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Daganzo de Arriba",
+    "base_url": "http://www.ayto-daganzo.org",
+    "visor_url": "https://www.ayto-daganzo.org/avisos/normas-subsidiarias-de-planeamiento-1995",
+    "pgou_pdf": "https://www.ayto-daganzo.org/media/8214/1-normas-subsidiarias-memoria-nnss.pdf",
+    "ordinances": [
+      "https://www.ayto-daganzo.org/media/6926/anexo-1-ordenanza-fiscal-f-11.pdf",
+      "https://www.ayto-daganzo.org/media/7769/ordenanzas-de-policia-y-buen-gobierno-desde-marzo-2025.pdf",
+      "https://www.ayto-daganzo.org/media/7305/anuncio-bocm-23-julio-2024-modificacion-definitiva-ordenanza-g25.pdf",
+      "https://www.ayto-daganzo.org/media/8366/anuncio-bocm-modificacion-definitiva-ordenanza-f4.pdf",
+      "https://www.ayto-daganzo.org/media/8447/publicado-en-el-bocam-12-de-febrero-2026-anuncio-definitivo-modificacion-ordenanza-g7.pdf",
+      "https://www.ayto-daganzo.org/media/7772/indice-ordenanzas-fiscales-2025.pdf",
+      "https://www.ayto-daganzo.org/media/7770/indice-ordenanzas-de-policia-y-buen-gobierno.pdf",
+      "https://www.ayto-daganzo.org/media/8365/ordenanzas-fiscales-2025.pdf",
+      "https://www.ayto-daganzo.org/media/3629/anuncio-de-consulta-publica-del-proyecto-de-ordenanza-municipal-sobre-gestion-de-bienes-comunales.pdf",
+      "https://www.ayto-daganzo.org/media/8367/anuncio-bocam-modificacion-definitiva-ordenanza-f1.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Escorial, El",
+    "base_url": "http://www.elescorial.es",
+    "visor_url": "https://idem.comunidad.madrid/cartografia/sitcm/html/visor.htm?municipio=054",
+    "pgou_pdf": "https://elescorial.es/wp-content/uploads/2023/06/aprobacion-definitiva-modificacion-nn.ss_.pdf",
+    "ordinances": [
+      "http://www.elescorial.es/descargas-pdf/descargasconcejalias/ayuntamiento/seguridad/policialocal/ordenanza%20trafico.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/Modificacion-Ordenanza-de-obras-via-publica.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/Ordenanza-de-obras-en-via-publica01.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/ORDENANZA-ARBOLADO.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/05/Ordenanza_animales-1.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/Ordenanza-de-obras-en-via-publica.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/LICENCIAS_URBANISTICAS.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/Ordenanza-municipal-de-medio-ambiente.pdf",
+      "https://elescorial.es/wp-content/uploads/2023/06/BOCM-20130928_Modificacion_Ordenanza_Apertura_de_actividades_de_servicios.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Estremera",
+    "base_url": "http://estremera.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Fresnedillas de la Oliva",
+    "base_url": "http://www.fresnedillasdelaoliva.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Fresno de Torote",
+    "base_url": "https://fresnodetorote.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Fuenlabrada",
+    "base_url": "http://www.ayto-fuenlabrada.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Fuente el Saz de Jarama",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Fuentidueña de Tajo",
+    "base_url": "http://www.fuentiduenadetajo.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Galapagar",
+    "base_url": "http://galapagar.es",
+    "visor_url": "https://idem.comunidad.madrid/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://transparencia.galapagar.es/wp-content/uploads/2024/01/ORDENANZA-IBI.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Garganta de los Montes",
+    "base_url": "http://www.gargantadelosmontes.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Gargantilla del Lozoya y Pinilla de Buitrago",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Gascones",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Getafe",
+    "base_url": "https://www.getafe.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Griñón",
+    "base_url": "https://www.grinon.es",
+    "visor_url": "https://grinon.es/anuncios-urbanisticos",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Guadalix de la Sierra",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Hiruela, La",
+    "base_url": "http://lahiruela.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Horcajo de la Sierra-Aoslos",
+    "base_url": "https://www.horcajodelasierra-aoslos.es",
+    "visor_url": "https://www.horcajodelasierra-aoslos.es/ciudadanos/tablon-municipal/433-eliminacion-del-requisito-de-calificacion-urbanistica-para-actividades-propias-del-ambito-rural",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Horcajuelo de la Sierra",
+    "base_url": "https://horcajuelodelasierra.es",
+    "visor_url": "http://www.madrid.org/cartografia/sitcm/html/visor.htm?municipio=071",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://horcajuelodelasierra.es/wp-content/uploads/2023/07/planos_ordenacion_012-inventario-de-edificaciones.pdf",
+      "https://horcajuelodelasierra.es/wp-content/uploads/2022/11/Ordenanza-12Contribuciones-Especiales.pdf",
+      "https://horcajuelodelasierra.es/wp-content/uploads/2022/11/Ordenanza-9Documentos-Administrativos.pdf",
+      "https://horcajuelodelasierra.es/wp-content/uploads/2022/11/Ordenanza-16Ocupacion-de-Terrenos.pdf",
+      "https://horcajuelodelasierra.es/wp-content/uploads/2022/11/Ordenanza-13Licencia-Apertura-Establecimiento.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Hoyo de Manzanares",
+    "base_url": "http://www.hoyodemanzanares.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Humanes de Madrid",
+    "base_url": "http://www.ayto-humanesdemadrid.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Leganés",
+    "base_url": "https://www.leganes.org/portal",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Loeches",
+    "base_url": "http://www.loeches.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Lozoyuela-Navas-Sieteiglesias",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Madarcos",
+    "base_url": "http://madarcos.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Madrid",
+    "base_url": "https://www.madrid.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Majadahonda",
+    "base_url": "https://www.majadahonda.org",
+    "visor_url": "https://www.majadahonda.org/normativa-urbanistica",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Manzanares el Real",
+    "base_url": "https://manzanareselreal.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Meco",
+    "base_url": "http://www.ayto-meco.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://ayto-meco.es/media/0v5d4xtb/ordenanza-normas-de-convivencia.pdf",
+      "https://ayto-meco.es/media/v1llcrew/ordenanza-vados.pdf",
+      "https://ayto-meco.es/media/3xkdyowi/ordenanza-tala-da%C3%B1os-bienes-municipales.pdf",
+      "https://ayto-meco.es/media/pajd1aqp/ordenanza-tenencia-y-protecci%C3%B3n-de-animales.pdf",
+      "https://ayto-meco.es/media/hw4id32l/ordenanza-de-saneamiento.pdf",
+      "https://ayto-meco.es/media/0ofntqjf/ordenanza-reguladora-de-las-licencias-y-declaraciones-responsables.pdf",
+      "https://ayto-meco.es/media/10qd3miv/ordenanza-general-de-recaudaci%C3%B3n.pdf",
+      "https://ayto-meco.es/media/tgphnmuz/ordenanza-limpieza-y-protecci%C3%B3n-espacios-p%C3%BAblicos.pdf",
+      "https://ayto-meco.es/media/bjkcp1xm/ordenanza-utilizaci%C3%B3n-caminos-rurales.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Mejorada del Campo",
+    "base_url": "http://www.mejoradadelcampo.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Miraflores de la Sierra",
+    "base_url": "http://www.mirafloresdelasierra.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanza-reguladora-5.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanzafiscalgeneral.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanza_civismo.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanza_animales.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2022/11/modificacionordenanzacementerio.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanzapreciospublicos.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanzafiscal26.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanza-fiscal-12.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2011/10/ordenanza_prestacion_servicios_p.pdf",
+      "https://www.mirafloresdelasierra.es/wp-content/uploads/2022/06/ORDENANZA-DE-PLUSVALIA.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Montejo de la Sierra",
+    "base_url": "https://www.montejodelasierra.net",
+    "visor_url": "http://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "https://www.montejodelasierra.net/wp-content/uploads/2022/08/APROBACION-DEFINITIVA-PRESUPUESTO-2022-BOCM-20220526-104.pdf",
+    "ordinances": [
+      "https://www.montejodelasierra.net/wp-content/uploads/2022/09/ORD.-No-8-REGULADORA-TASA-LICENCIAS-URBANISTICAS-MODIFICACION-BOCM-No-11-14_01_2009.pdf",
+      "https://www.montejodelasierra.net/wp-content/uploads/2022/09/ORD.-No-8-REGULADORA-TASA-LICENCIAS-URBANISTICAS-BOCM-No-305-23_12_2004.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Moraleja de Enmedio",
+    "base_url": "https://ayto-moraleja.es",
+    "visor_url": "https://ayto-moraleja.es/normas-subsidiarias-de-planeamiento",
+    "pgou_pdf": "https://ayto-moraleja.es/wp-content/uploads/2021/11/BOCM-20211011-61.pdf",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Moralzarzal",
+    "base_url": "https://www.moralzarzal.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Morata de Tajuña",
+    "base_url": "https://www.ayuntamientodemorata.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Móstoles",
+    "base_url": "https://www.mostoles.es/es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Navalafuente",
+    "base_url": "https://www.navalafuente.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Navalagamella",
+    "base_url": "http://www.aytonavalagamella.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Navalcarnero",
+    "base_url": "http://navalcarnero.es/navalcarnero",
+    "visor_url": "https://navalcarnero.es/navalcarnero/prensa/?paged=2",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://navalcarnero.es/navalcarnero/normativa/files/ordenanza-ayuda-ibi-2019.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/ordenanzas-fiscales-2025-navalcarnero-definitivas.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/publicacion-ordenanza-venta-ambulante-navalcarnero-BOCM-20220809.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/ordenanzas-2017-definitivas.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/Ordenanza-Intervencion-Control-Actuaciones-Urbanisticas.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/ANUNCIO-CONSULTA-P%C3%9ABLICA-PREVIA-ORDENANZA.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/ordenanza-proteccion-medio-ambiente-urbano.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/ordenanzas-2018-definitivas.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/CRITERIOS-JUSTIFICATIVOS-A-LA-ORDENANZA-VIGENTE-CON-AYUDAS-V.GENERO.pdf",
+      "https://navalcarnero.es/navalcarnero/normativa/files/ordenanzas-fiscales-2020-definitivas.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Navarredonda y San Mamés",
+    "base_url": "https://navarredondaysanmames.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://navarredondaysanmames.org/wp-content/uploads/Modificacion-Ordenanza-Cementerio-BOCM-20240628-59.pdf",
+      "https://navarredondaysanmames.org/wp-content/uploads/BOCM-20240603-64-modificacion-ordenanza-carpas.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Navas del Rey",
+    "base_url": "http://www.navasdelrey.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Nuevo Baztán",
+    "base_url": "https://ayto-nuevobaztan.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Olmeda de las Fuentes",
+    "base_url": "http://www.olmedadelasfuentes.es",
+    "visor_url": "https://www.olmedadelasfuentes.es/Ficheros/Documentos/Instruccion-n-3---aclaracion-terrazas-sobre-cubierta.pdf",
+    "pgou_pdf": "https://www.olmedadelasfuentes.es/Ficheros/Documentos/Instruccion-n-3---aclaracion-terrazas-sobre-cubierta.pdf",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Orusco de Tajuña",
+    "base_url": "https://www.orusco.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Paracuellos de Jarama",
+    "base_url": "https://www.paracuellosdejarama.es",
+    "visor_url": "https://citymap.tecnogeows.com/user/101552155529107607471/map/Ap5eADbCMbtcq6PvpCRHdw",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Parla",
+    "base_url": "https://www.ayuntamientoparla.es",
+    "visor_url": "https://www.ayuntamientoparla.es/servicios/desarrollo-urbano-e-industrial/planeamiento-en-vigor/view",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Patones",
+    "base_url": "http://www.patones.net",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Pedrezuela",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Pelayos de la Presa",
+    "base_url": "https://www.aytopelayosdelapresa.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Perales de Tajuña",
+    "base_url": "http://www.ayto-peralestajuna.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.ayto-peralestajuna.org/principal/DescargarDocumento/?nombre=ORDENANZA-REGULADORA-DE-LA-TASA-POR-PRESTACION-DEL-SERVICIO-Y-REALIZACION-DE-ACTIVIDADES-DEPORTIVAS.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Pezuela de las Torres",
+    "base_url": "https://pezueladelastorres.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Pinilla del Valle",
+    "base_url": "https://www.pinilladelvalle.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Piñuécar-Gandullas",
+    "base_url": "http://xn--ayuntamientopiuecargandullas-byc.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Pozuelo de Alarcón",
+    "base_url": "https://www.pozuelodealarcon.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Pozuelo del Rey",
+    "base_url": "http://www.pozuelodelrey.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "http://www.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaReguladoradeServidumbresUrbanas.pdf",
+      "http://www.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaFiscalReguladoradelaTasaporOtorgamientodelaLicenciaparalaTenenciadeAnimalesPotencialmentePeligrosos.pdf",
+      "http://www.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaFiscalReguladoradelaTasaporUtilizacionPrivativadelDominioPublico.pdf",
+      "http://www.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaMunicipalReguladoradelaTenenciadeAnimalesPotencialmentePeligrosos.pdf",
+      "https://www.pozuelodelrey.es/Ficheros/Documentos/Ordenanza---Bodas.pdf",
+      "http://cms.pozuelodelrey.es/Ficheros/Documentos/Ordenanza-fiscal-IVTM-xmodificacion-art.6x.pdf",
+      "http://www.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaFiscalReguladoradelaTasaporelOtorgamientodeLicenciasdeAperturadeEstablecimientos.pdf",
+      "http://cms.pozuelodelrey.es/Ficheros/Documentos/Ordenanza-CASA-NIxOS---BOCM.pdf",
+      "http://cms.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaMunicipalparalaProtecciondelosEspaciosPublicos.pdf",
+      "http://www.pozuelodelrey.es/Ficheros/Documentos/OrdenanzaFiscalReguladoradelaTasaporelServiciodeRecogidaDomiciliariadeBasuras.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Prádena del Rincón",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Puebla de la Sierra",
+    "base_url": "https://puebladelasierra.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Puentes Viejas",
+    "base_url": "http://www.puentesviejas.org",
+    "visor_url": "https://www.puentesviejas.org/wp-content/uploads/2021/06/NORMAS_COMPLEMENTARIAS_Y_SUBSIDIARIAS_DEL_PLANEAMIENTO_DE_PUENTES_VIEJAS.pdf",
+    "pgou_pdf": "https://www.puentesviejas.org/wp-content/uploads/2021/06/NORMAS_COMPLEMENTARIAS_Y_SUBSIDIARIAS_DEL_PLANEAMIENTO_DE_PUENTES_VIEJAS.pdf",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Quijorna",
+    "base_url": "http://www.aytoquijorna.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Rascafría",
+    "base_url": "http://www.rascafria.org",
+    "visor_url": "http://www.rascafria.org/aprobacion-inicial-en-los-terminos-que-figuran-en-el-expediente-de-la-modificacion-de-las-normas-subsidiarias-urbanisticas-de-1985/",
+    "pgou_pdf": "",
+    "ordinances": [
+      "http://www.rascafria.org/wp-content/uploads/2017/05/ordenanza-aducci%C3%B3n.pdf",
+      "https://www.rascafria.org/wp-content/uploads/2022/04/ORDENANZA-PLUSVALIA.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Redueña",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Ribatejada",
+    "base_url": "https://www.ribatejada.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.ribatejada.es/wp-content/uploads/2025/10/borrador-definitivo-ordenanza-festejos-taurinos-ayto-ribatejada.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Rivas-Vaciamadrid",
+    "base_url": "https://www.rivasciudad.es",
+    "visor_url": "https://www.rivasciudad.es/geoportal/normativa-urbanistica-vigente/",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Robledillo de la Jara",
+    "base_url": "https://www.robledillodelajara.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Robledo de Chavela",
+    "base_url": "https://www.robledodechavela.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Robregordo",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Rozas de Madrid, Las",
+    "base_url": "https://www.lasrozas.es",
+    "visor_url": "https://www.lasrozas.es/sites/default/files/inline-images/Visor3_0.jpg",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Rozas de Puerto Real",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "San Agustín del Guadalix",
+    "base_url": "http://www.sanagustindelguadalix.net",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://sanagustindelguadalix.net/wp-content/uploads/2010/02/pdf_concejalia_medioambiente_ordenanza_medioambiente.pdf",
+      "http://wordpress.sanagustindelguadalix.net/wp-content/uploads/2010/02/pdf_concejalia_medioambiente_ordenanza_medioambiente.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "San Fernando de Henares",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "San Lorenzo de El Escorial",
+    "base_url": "https://www.aytosanlorenzo.es",
+    "visor_url": "http://www.madrid.org/cartografia/planea/planeamiento/html/web/VisorPlaneamiento.htm",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "San Martín de la Vega",
+    "base_url": "https://ayto-smv.es",
+    "visor_url": "https://ayto-smv.es/download/4a8446de0bdaa4b23558c581b89b3d7b/624ba182f2e84380ef9fcc2d6327c9d5/CONVENIO-URBANISTICO.pdf",
+    "pgou_pdf": "https://ayto-smv.es/download/ordenanzas/fiscales/b._tasas/5.TASA-POR-INTERVENCION-MUNICIPAL-EN-LA-TRAMITACION-DE-FIGURAS-DE-PLANEAMIENTO-DE-DESARROLLO-DE-LAS-NORMAS-SUBSIDIARIAS.pdf",
+    "ordinances": [
+      "https://ayto-smv.es/download/ordenanzas/tramitacion_de_ordenananzas/reglamento_regulador_complemento_productividad_ayuntamiento_-_exp_publica_1505_a_23062023/Reglamento-Regulador-Complemento-Productividad-Ayuntmaiento.pdf",
+      "https://ayto-smv.es/download/ordenanzas/fiscales/b._tasas/8.-TASA-POR-UTILIZACION-PRIVATIVA-O-APROVECHAMIENTO-ESPECIAL-DEL-DOMINIO-PUBLICO-LOCAL.pdf",
+      "https://ayto-smv.es/download/ordenanzas/ordenanzas_gubernativas/medio_ambiente_y_urbanismo/reglserpubzonasverdes.pdf",
+      "https://ayto-smv.es/download/ordenanzas/ordenanzas_gubernativas/d7f2d5928e7c390284ca329cd9f1fd70/ordficheros_modif29052014.pdf",
+      "https://ayto-smv.es/download/ordenanzas/ordenanzas_gubernativas/d7f2d5928e7c390284ca329cd9f1fd70/4soto.pdf",
+      "https://ayto-smv.es/download/ordenanzas/ordenanzas_gubernativas/d4b83dd487605efbd0b4a92feda955a0/Ord-reg-Mov-Urb-SMV.pdf",
+      "https://ayto-smv.es/download/ordenanzas/ordenanzas_gubernativas/d7f2d5928e7c390284ca329cd9f1fd70/1escudo.pdf",
+      "https://ayto-smv.es/download/ordenanzas/tramitacion_de_ordenananzas/ordenanza_bases_reguladoras_concesion_de_ayudas_a_centros_educativos_de_san_martin_de_la_vega_para_adquisicion_de_libros_de_texto_y_material_escolar/texto_ordenanza_ayudas_adquisicion_libros_texto.pdf",
+      "https://ayto-smv.es/download/ordenanzas/fiscales/a._impuestos/ORDENANZA-FISCAL-REGULADORA-DEL-IMPUESTO-MUNICIPAL-SOBRE-GASTOS-SUNTUARIOS.pdf",
+      "https://ayto-smv.es/download/ordenanzas/fiscales/b._tasas/8-BIS.-TASA-POR-APROVECHAMIENTO-ESPECIAL-DEL-DOMINIO-PUBLICO-LOCAL-A-FAVOR-DE-EMPRESAS-EXPLOTADORAS-DE-SERVICIOS-DE-SUMINISTROS-DE-INTERES-GENERAL.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "San Martín de Valdeiglesias",
+    "base_url": "http://www.sanmartindevaldeiglesias.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "San Sebastián de los Reyes",
+    "base_url": "https://www.ssreyes.org",
+    "visor_url": "https://www.ssreyes.org/planeamiento-urban%C3%ADstico",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Santa María de la Alameda",
+    "base_url": "http://www.santamariadelaalameda.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Santorcaz",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Santos de la Humosa, Los",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Serna del Monte, La",
+    "base_url": "http://www.lasernadelmonte.org",
+    "visor_url": "http://www.lasernadelmonte.org/ciudadanos/tablon-municipal/493-exposicion-publica-aprobacion-ordenanza-municipal-reguladora-de-actuaciones-urbanisticas-y-ejercicio-de-actividades",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Serranillos del Valle",
+    "base_url": "http://serranillosdelvalle.es/portal",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Sevilla la Nueva",
+    "base_url": "http://www.ayto-sevillalanueva.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Soto del Real",
+    "base_url": "https://www.ayto-sotodelreal.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Talamanca de Jarama",
+    "base_url": "https://www.talamancadejarama.org",
+    "visor_url": "",
+    "pgou_pdf": "https://www.talamancadejarama.org/wp-content/uploads/2022/10/NORMAS-URBANISTICAS-Enero2006.pdf",
+    "ordinances": [
+      "https://www.talamancadejarama.org/wp-content/uploads/2019/02/Ordenanza-municipal-reguladora-de-la-tenencia-y-protecci%C3%B3n-de-animales-dom%C3%A9sticos-y-de-compa%C3%B1%C3%ADa..pdf",
+      "https://www.talamancadejarama.org/wp-content/uploads/2022/11/Ordenanza-Fiscal-No-15-IVTNU.pdf",
+      "https://www.talamancadejarama.org/wp-content/uploads/2021/12/ORDENANZA-FISCAL-REGULADORA-Y-SOLICITUD-CINE.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Tielmes",
+    "base_url": "http://www.tielmes.es",
+    "visor_url": "https://www.tielmes.es/normas-urbanisticas#",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Titulcia",
+    "base_url": "https://titulcia.es",
+    "visor_url": "https://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Torrejón de Ardoz",
+    "base_url": "https://www.ayto-torrejon.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Torrejón de la Calzada",
+    "base_url": "https://www.aytotorrejoncalzada.es",
+    "visor_url": "https://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "https://www.aytotorrejoncalzada.es/wp-content/uploads/2021/06/Aprobacion-definitiva-Ordenanza-Plan-Especial-Pago-y-modificacion-IBI-y-Basura.pdf",
+    "ordinances": [
+      "https://www.aytotorrejoncalzada.es/wp-content/uploads/2021/05/20181128_Ordenanza-Reguladora-de-la-Tenencia-de-Perros-y-Otros-animales-domesticos-BOCM-no-27-2009-4.pdf",
+      "https://www.aytotorrejoncalzada.es/wp-content/uploads/2025/04/Ordenanza-basura-25.pdf",
+      "https://www.aytotorrejoncalzada.es/wp-content/uploads/2021/06/Ordenanzas-Cementerio-T.-Calzada.pdf",
+      "https://www.aytotorrejoncalzada.es/wp-content/uploads/2023/08/Ordenanza-Convivencia.pdf",
+      "https://www.aytotorrejoncalzada.es/wp-content/uploads/2021/06/OF-tram-y-supervision-licencias-urbanisticas.pdf",
+      "https://www.aytotorrejoncalzada.es/wp-content/uploads/2024/01/Ordenanza-reguladora-del-regimen-de-licencia-y-declaracion-responsable.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Torrejón de Velasco",
+    "base_url": "https://www.ayto-torrejondevelasco.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Torrelaguna",
+    "base_url": "http://www.torrelaguna.net",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Torrelodones",
+    "base_url": "https://www.torrelodones.es",
+    "visor_url": "https://www.torrelodones.es/images/iconos/torrelodones/sendas.png",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Torremocha de Jarama",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Torres de la Alameda",
+    "base_url": "https://www.torresdelaalameda.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Tres Cantos",
+    "base_url": "https://web.trescantos.es",
+    "visor_url": "https://web.trescantos.es/tramites/tramites-por-areas/buscar-tramites/?_materias=planeamiento",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://web.trescantos.es/contenido/urbanismo/ptm_ordenanzas.pdf",
+      "https://web.trescantos.es/contenido/fondo-documental/ordenanzas_fiscales2015.pdf",
+      "https://web.trescantos.es/contenido/fondo-documental/OrdenanzaZBE.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Valdaracete",
+    "base_url": "https://www.valdaracete.org",
+    "visor_url": "https://www.valdaracete.org/index.php/component/docman/doc_download/5-03-02-13-ordenanza-reguladora-de-la-tasa-por-licencias-urbanisticas-exigidas-por-la-legislacion-del-suelo-y-ordenancion-urbana?Itemid=",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Valdeavero",
+    "base_url": "http://www.ayuntamientovaldeavero.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Valdelaguna",
+    "base_url": "http://www.valdelaguna.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Valdemanco",
+    "base_url": "http://www.valdemanco.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Valdemaqueda",
+    "base_url": "http://www.aytovaldemaqueda.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Valdemorillo",
+    "base_url": "https://www.aytovaldemorillo.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Valdemoro",
+    "base_url": "http://www.valdemoro.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Valdeolmos-Alalpardo",
+    "base_url": "http://valdeolmos-alalpardo.org",
+    "visor_url": "https://valdeolmos-alalpardo.org/ayudas-sociales/ayudas-sociales/ayudas-sociales-en-el-impuesto-sobre-construcciones-instalaciones-obras-y-tasa-urbanistica/",
+    "pgou_pdf": "http://valdeolmos-alalpardo.org/wp-content/uploads/Documento_incentivos_rehabilitacion.pdf",
+    "ordinances": [
+      "https://valdeolmos-alalpardo.org/wp-content/uploads/2024/06/Ordenanza-F-10-Bodas-civiles2.pdf",
+      "https://valdeolmos-alalpardo.eu/wp-content/uploads/Ordenanza-M-4-Aprovechamiento-del-dominio-publico.pdf",
+      "https://valdeolmos-alalpardo.org/wp-content/uploads/2024/06/Ordenanza-F-8-Apertura-establecimientos2.pdf",
+      "https://valdeolmos-alalpardo.org/wp-content/uploads/2021/03/Ordenanza-F-16-Servicio-de-agua.pdf",
+      "https://valdeolmos-alalpardo.org/wp-content/uploads/2021/02/Ordenanza-F-4-Vehiculos-de-traccion-mecanica3.pdf",
+      "https://valdeolmos-alalpardo.org/wp-content/uploads/2024/06/Ordenanza-F-2-Construciones-instalaciones-y-obras5.pdf",
+      "https://valdeolmos-alalpardo.eu/wp-content/uploads/Ordenanza-M-2-Venta-Ambulante.pdf",
+      "https://valdeolmos-alalpardo.eu/wp-content/uploads/Ordenanza-M-3-Tenencia-perros-y-otros-animales.pdf",
+      "http://www.valdeolmos-alalpardo.org/wp-content/uploads/2026/01/Ordenanza-F-7-Residuos-urbanos2.pdf",
+      "https://valdeolmos-alalpardo.eu/wp-content/uploads/Ordenanza-F-15-Entrada-a-espectaculos.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Valdepiélagos",
+    "base_url": "https://www.valdepielagos.es",
+    "visor_url": "https://www.valdepielagos.es/planeamiento/ \"Enlace permanente: Planeamiento\"",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.valdepielagos.es/wp-content/uploads/2025/08/ORDENANZA-I.V.T.M.-antigua.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2016/11/ordenanza_venta_ambulante.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2016/11/ordenanza_tasa_recogida_basuras.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2016/11/ordenanza_licencia_apertura_establecimientos.pdf",
+      "https://www.valdepielagos.es/wp-content/uploads/2022/11/ORDENANZA-USO-COWORKING-1.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2016/11/ordenanza_seguridad_y_convivencia.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2018/12/ORDENANZA-TARJETA-ESTACIONAMIENTO.-00000002.pdf",
+      "https://www.valdepielagos.es/wp-content/uploads/2023/09/ORDENANZA-FISCAL-REGULADORA-DEL-IMPUESTO-SOBRE-EL-INCREMENTO-DE-VALOR-DE-LOS-TERRENOS-DE-NATURALEZA-URBANA.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2016/11/ordenanza_impuesto_sobre_gastos_suntuarios.pdf",
+      "http://www.valdepielagos.es/wp-content/uploads/2016/11/ordenanza_tasa_utilizacion_privativa.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Valdetorres de Jarama",
+    "base_url": "https://www.ayto-valdetorresdejarama.es",
+    "visor_url": "https://www.ayto-valdetorresdejarama.es/media/20894/calificacion-urbanistica.pdf \"Calificación Urbanistica.pdf\"",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.ayto-valdetorresdejarama.es/media/28316/ordenanza-contribuciones-especiales.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Valdilecha",
+    "base_url": "http://www.valdilecha.org",
+    "visor_url": "https://www.valdilecha.org/Ficheros/Documentos/APROBA.PROVISIONALMODIF.ORDENANZATASALICENCIAURBANISTICA.pdf",
+    "pgou_pdf": "https://www.valdilecha.org/Ficheros/Documentos/publicacionboletinoficialcomunidaddemadrid.pdf",
+    "ordinances": [
+      "http://www.valdilecha.org/Ficheros/Documentos/ORDENANZAREGIMENDELICENCIAYD.R.PARAACTOSDECONSTRUCCIONYEDIFICACION.pdf",
+      "http://www.valdilecha.org/Ficheros/Documentos/ORDENANZADETENENCIACONTROLYPROTECCIONDEANIMALESDECOMPANIA.pdf",
+      "http://www.valdilecha.org/Ficheros/Documentos/TEXTOINTEGROORDENANZAESTACIONGESTIONINTEGRALDEAPLICACIONESFITOSANITARIAS(1).pdf",
+      "http://www.valdilecha.org/Ficheros/Documentos/46.REGIMENDELICENCIAYDECLARACIONRESPONSABLEPARAACTOSDECONSTRUCCIONYEDIFICACION.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Valverde de Alcalá",
+    "base_url": "http://www.valverdedealcala.es",
+    "visor_url": "http://www.valverdedealcala.es/descargas/planos-urbanismo-valverde.pdf",
+    "pgou_pdf": "",
+    "ordinances": [
+      "http://www.valverdedealcala.es/descargas/ordenanza26.pdf",
+      "http://www.valverdedealcala.es/descargas/ordenanza4.pdf",
+      "http://www.valverdedealcala.es/descargas/ordenanza-36.pdf",
+      "http://www.valverdedealcala.es/descargas/ordenanzaIAE.pdf",
+      "http://www.valverdedealcala.es/descargas/ORDENANZAlicenciasOcupacion.pdf",
+      "http://www.valverdedealcala.es/descargas/28_ORDENANZA_DE_RESIDUOS_DE_CONSTRUCCION_DEMOLICION.pdf",
+      "http://www.valverdedealcala.es/descargas/ordenanza20.pdf",
+      "http://www.valverdedealcala.es/descargas/ORDENANZA_TASA_POR_USO_PRIVATIVO.pdf",
+      "http://www.valverdedealcala.es/descargas/ordenanza25.pdf",
+      "http://www.valverdedealcala.es/descargas/OrdenanzaICO.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Velilla de San Antonio",
+    "base_url": "http://www.ayto-velilla.es",
+    "visor_url": "https://www.ayto-velilla.es/wp-content/uploads/anuncio-tablon-1.pdf",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.ayto-velilla.es/wp-content/uploads/ordenanza-3-plusvalia-mod-09012023.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Vellón, El",
+    "base_url": "http://www.elvellon.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Venturada",
+    "base_url": "https://www.venturada.org",
+    "visor_url": "https://idem.madrid.org/cartografia/sitcm/html/visor.htm",
+    "pgou_pdf": "https://venturada.org/wp-content/uploads/2025/11/Fichas-resumen-ordenanzas.pdf",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villa del Prado",
+    "base_url": "https://www.villadelprado.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Villaconejos",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Villalbilla",
+    "base_url": "http://www.ayto-villalbilla.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Villamanrique de Tajo",
+    "base_url": "",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": "no website URL found"
+  },
+  {
+    "name": "Villamanta",
+    "base_url": "http://www.villamanta.es",
+    "visor_url": "http://81.46.222.82:8080/quercus/sig-alberche/index-28174.php",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villamantilla",
+    "base_url": "http://www.villamantilla.org",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Villanueva de la Cañada",
+    "base_url": "http://www.ayto-villacanada.es",
+    "visor_url": "http://www.ayto-villacanada.es/urbanismo-y-vivienda/licencias-urbanisticas/",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villanueva de Perales",
+    "base_url": "http://www.villanuevadeperales.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Fiscal-Reguladora-Impuesto-Construcciones-Instalaciones-Obras.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Fiscal-Reguladora-Tasa-Expedicion-Documentos-Administrativos.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Fiscal-Reguladora-Tasa-Otorgamiento-Licencias-Urbanisticas.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Reguladora-Tasa-Otorgamiento-Licencias-Urbanisticas.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Reguladora-Garantias-Solicitud-Licencia-Obra-Nueva.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Reguladora-Condiciones-Esteticas-Edificios-Residenciales.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Creacion-Ficheros-Datos-Caracter-Personal.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Fiscal-del-Cementerio.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Fiscal-Reguladora-Tasa-de-Basura.pdf",
+      "http://www.villanuevadeperales.es/wp-content/uploads/2015/12/Ordenanza-Reguladora-Tasa-Celebracion-Matrimonios-Civiles.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  },
+  {
+    "name": "Villanueva del Pardillo",
+    "base_url": "http://www.vvapardillo.org",
+    "visor_url": "https://www.vvapardillo.org/ayuntamiento/normativa-municipal#sppb-tab1-4",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://vvapardillo.org/images/doc/ordenanzas/nofiscales/ordnofiscal10.pdf",
+      "https://vvapardillo.org/images/doc/ordenanzas/nofiscales/ordnofiscal22.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villar del Olmo",
+    "base_url": "http://www.villardelolmo.es",
+    "visor_url": "http://www.villardelolmo.es/Ficheros/Documentos/03.PI02.1PlaneamientoVigenteNNSSTM.pdf",
+    "pgou_pdf": "http://www.villardelolmo.es/Ficheros/Documentos/03.PI02.1PlaneamientoVigenteNNSSTM.pdf",
+    "ordinances": [
+      "http://www.villardelolmo.es/Ficheros/Documentos/ORDENANZABASURA.pdf",
+      "http://www.villardelolmo.es/Ficheros/Documentos/ORDENANZACEMENTERIO.pdf",
+      "http://www.villardelolmo.es/Ficheros/Documentos/ORDENANZATARJETAESTACIONAMIENTOMINUSVALIDOS2013.pdf",
+      "http://www.villardelolmo.es/Ficheros/Documentos/ORDENANZADOCUMENTOS.pdf",
+      "http://www.villardelolmo.es/Ficheros/Documentos/ORDENANZAIVTM.pdf",
+      "http://www.villardelolmo.es/Ficheros/Documentos/PlanoordenanzasEurovillas.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villarejo de Salvanés",
+    "base_url": "https://www.villarejodesalvanes.es",
+    "visor_url": "http://grupoazuagamultidioma.telematicos.es/index.php/component/docman/doc_download/201-anexo-i-declaracion-conformidad-ordenacion-urbanistica-ejecucion?Itemid=",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.villarejodesalvanes.es/wp-content/uploads//Ordenanzas/catastro/MAPA%20GENERAL%201907.pdf",
+      "https://www.villarejodesalvanes.es/wp-content/uploads//Ordenanzas/catastro/1907%20VARIACIONES.pdf",
+      "https://www.villarejodesalvanes.es/wp-content/uploads//Ordenanzas/ORDENANZA%20MUNICIPAL%20DE%20TRAFICO,%20CIRCULACION%20Y%20SEGURIDAD%20VIAL.pdf",
+      "https://www.villarejodesalvanes.es/wp-content/uploads//ORDENANZA_DE_TRANSPARENCIA_BOCM_num_276-20_nom_2015.pdf"
+    ],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villaviciosa de Odón",
+    "base_url": "https://www.aytovillaviciosadeodon.es",
+    "visor_url": "https://www.aytovillaviciosadeodon.es/tu-ayuntamiento/servicios-y-areas/urbanismo-y-planificacion-del-territorio/servicios/licencias-urbanisticas/licencias-de-obras",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Villavieja del Lozoya",
+    "base_url": "http://villaviejadellozoya.es",
+    "visor_url": "https://www1.sedecatastro.gob.es//Cartografia/mapa.aspx?refcat=3698405VL4339N",
+    "pgou_pdf": "",
+    "ordinances": [],
+    "has_viewer": true,
+    "error": ""
+  },
+  {
+    "name": "Zarzalejo",
+    "base_url": "http://www.zarzalejo.es",
+    "visor_url": "",
+    "pgou_pdf": "",
+    "ordinances": [
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-FISCAL-REGULADORA-DE-LA-TASA-POR-LOS-DOCUMENTOS-QUE-EXPIDAN-O-DE-QUE-ENTIENDAN-LA-ADMINISTRACION-O-LAS-AUTORIDADES-MUNICIPALES.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-FISCAL-DEL-IMPUESTO-SOBRE-CONSTRUCCIONES-INSTALACIONES-Y-OBRAS.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2025/02/ORDENANZA-FISCAL-TASA-RECOGIDA-RESIDUOS-URBANOS.-21-02-2025.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-FISCAL-REGULADORA-DE-LA-TASA-POR-APERTURA-DE-ESTABLECIMIENTOS.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2025/06/20241106_Otros_ORDENANZA-PRECIO-PUBLICO-PISCINA-AL-AIRE-LIBRE-2.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-FISCAL-DE-LA-TASA-POR-CELEBRACION-DE-BODAS-CIVILES-EN-DEPENDENCIAS-MUNICIPALES.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-FISCAL-REGULADORA-DE-LA-TASA-POR-RECOGIDA-DE-BASURAS-RESTOS-VEGETALES-Y-ENSERES.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-FISCAL-REGULADORA-DE-LA-TASA-POR-LICENCIAS-Y-AUTORIZACIONES-ADMINISTRATIVAS-DE-AUTO-TAXI-Y-VEHICULOS-DE-ALQUILER.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-REGULADORA-DEL-CONTENIDO-DE-LA-DECLARACION-RESPONSABLE-URBANISTICA-Y-SUS-MODELOS-NORMALIZADOS.pdf",
+      "https://www.zarzalejo.es/wp-content/uploads/2022/06/ORDENANZA-SOBRE-EL-IMPUESTO-SOBRE-VEHICULOS-DE-TRACCION-MECANICA.pdf"
+    ],
+    "has_viewer": false,
+    "error": ""
+  }
+]

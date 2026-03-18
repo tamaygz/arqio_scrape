@@ -1,0 +1,53 @@
+.DS_Store
+
+# Node dependency and build dirs (all depths)
+**/node_modules/
+**/dist/
+**/.next/
+**/dist-ssr/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+# Virtual environments
+**/.venv/
+**/venv/
+**/firecrawl_env/
+**/crm_lead_enrichment_env/
+apps/python-sdk/.venv/
+
+# Env / secrets
+.env
+apps/api/.env.local
+apps/test-suite/.env
+
+# Databases / cache
+*.csv
+dump.rdb
+.rdb
+/mongo-data
+
+# Logs
+/apps/api/logs/
+/apps/api/debug/
+apps/test-suite/logs
+apps/test-suite/load-test-results/test-run-report.json
+**/*.log
+
+# Build artefacts
+/apps/api/running-docs/
+/apps/go-html-to-md-service/.gomodcache/
+apps/js-sdk/firecrawl/dist
+target/
+
+# Editor
+.vscode
+
+# Misc
+llm-links.txt
+mapped-links.txt
+gke-key.json
+CLAUDE.local.md
+apps/playwright-service-ts/package-lock.json
